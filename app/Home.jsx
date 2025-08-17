@@ -1,10 +1,11 @@
- import React from "react";
+ import { useNavigation } from "expo-router";
+import React from "react";
 import { Button, Image, ScrollView, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
-const Home = ({navigation}) => {
+const Home = () => {
     // console.log("hello ",props);
     
-    
+  const navigation = useNavigation();  
   return (
     <ScrollView>
       <View style={styles.homeStyle}>
@@ -23,7 +24,7 @@ const Home = ({navigation}) => {
           title="View Family Members"
         />
 
-        <TouchableOpacity style={styles.whiteButton} onPress={() => navigation.navigate("Friends")}>
+        <TouchableOpacity style={styles.whiteButton} onPress={() => navigation.navigate("ScreenList")}>
           <Text style={styles.whiteColor}>View Friends</Text>
         </TouchableOpacity>
 
